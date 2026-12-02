@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://land.blackvault.co.ke/sitemap.xml
